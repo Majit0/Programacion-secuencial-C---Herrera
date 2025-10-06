@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kurikoko\\source\\repos\\Programacion Secuencial C# - Herrera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{291A30B9-252B-4263-97C9-171B6873DD0C}|Programacion Secuencial C# - Herrera\\Programacion Secuencial C# - Herrera.csproj|c:\\users\\kurikoko\\source\\repos\\programacion secuencial c# - herrera\\programacion secuencial c# - herrera\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{291A30B9-252B-4263-97C9-171B6873DD0C}|Programacion Secuencial C# - Herrera\\Programacion Secuencial C# - Herrera.csproj|solutionrelative:programacion secuencial c# - herrera\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\Programacion Secuencial C# - Herrera\\Programacion Secuencial C# - Herrera\\Program.cs",
+              "RelativeDocumentMoniker": "Programacion Secuencial C# - Herrera\\Program.cs",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\Programacion Secuencial C# - Herrera\\Programacion Secuencial C# - Herrera\\Program.cs*",
+              "RelativeToolTip": "Programacion Secuencial C# - Herrera\\Program.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwC4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:44:10.053Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

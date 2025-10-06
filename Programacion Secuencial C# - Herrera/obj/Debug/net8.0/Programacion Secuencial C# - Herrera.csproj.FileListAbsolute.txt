@@ -1,0 +1,14 @@
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\bin\Debug\net8.0\Programacion Secuencial C# - Herrera.exe
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\bin\Debug\net8.0\Programacion Secuencial C# - Herrera.deps.json
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\bin\Debug\net8.0\Programacion Secuencial C# - Herrera.runtimeconfig.json
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\bin\Debug\net8.0\Programacion Secuencial C# - Herrera.dll
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\bin\Debug\net8.0\Programacion Secuencial C# - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.AssemblyInfoInputs.cache
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.AssemblyInfo.cs
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.csproj.CoreCompileInputs.cache
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.dll
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\refint\Programacion Secuencial C# - Herrera.dll
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\Programacion Secuencial C# - Herrera.genruntimeconfig.cache
+C:\Users\Kurikoko\source\repos\Programacion Secuencial C# - Herrera\Programacion Secuencial C# - Herrera\obj\Debug\net8.0\ref\Programacion Secuencial C# - Herrera.dll
